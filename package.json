@@ -26,7 +26,7 @@
     "gotarffplod": "latest",
     "gotplod": "latest",
     "jsonfile": "^2.2.3",
-    "kerberos": "~0.0.17",
+    "kerberos": "~7.1.0",
     "mongoose": "~4.4.5",
     "node-uuid": "latest",
     "nodemw": "0.8.1",
@@ -34,7 +34,7 @@
     "twitter": "latest"
   },
   "devDependencies": {
-    "grunt": "~0.4.1",
+    "grunt": "~1.6.3",
     "grunt-apidoc": "^0.11.0",
     "grunt-contrib-clean": "~1.0.0",
     "grunt-contrib-jshint": "~1.0.0",
